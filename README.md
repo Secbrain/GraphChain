@@ -2,7 +2,7 @@
 
 **GraphChain** is a fine-grained, causality-preserving framework for dynamic graph classification. Unlike traditional event-stream or snapshot-based DGNNs, GraphChain represents temporal evolution as a sequence of **micro-slices**, temporally consistent, order-preserving subgraphs, enabling localized reasoning while preserving global causal coherence.
 
-We introduce: (i) A **causal intra-slice encoder** for temporally ordered message passing. (ii) A **causal inter-slice reader** (GRU or attention-based) for long-range temporal dependencies. (iii) A **dual-timescale gating mechanism** that balances transient bursts and persistent context. (iv) Auxiliary losses, **slice-chain consistency** and **temporal contrastive loss (TCL)** — aligning local and global decisions. (v) A lightweight **prototype memory** enabling class-incremental learning.
+We introduce: (i) A **causal intra-slice encoder** for temporally ordered message passing. (ii) A **causal inter-slice reader** (GRU or attention-based) for long-range temporal dependencies. (iii) A **dual-timescale gating mechanism** that balances transient bursts and persistent context. (iv) Auxiliary losses, **slice-chain consistency** and **temporal contrastive loss (TCL)**, aligning local and global decisions. (v) A lightweight **prototype memory** enabling class-incremental learning.
 
 ## Requirements
 
